@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Famille Kouakou — Connexion</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="login-bg">
+    <div class="login-wrap">
+      <div class="brand-card">
+        <div class="logo">FK</div>
+        <h1>FAMILLE KOUAKOU</h1>
+        <p class="tag">Gestion simplifiée des tâches, stocks et suivi</p>
+      </div>
+      <div class="login-card">
+        <h2>Connexion</h2>
+        <form id="loginForm" class="form">
+          <label for="username">Nom d'utilisateur</label>
+          <input id="username" type="text" placeholder="Ex: ARTHUR" required autocomplete="username" />
+          <label for="password">Mot de passe</label>
+          <input id="password" type="password" placeholder="Mot de passe" required autocomplete="current-password" />
+          <button class="btn btn-primary" type="submit">Se connecter</button>
+        </form>
+        <p class="muted">Identifiants par défaut disponibles dans le PDF inclus.</p>
+        <div class="help">Contact: <strong>admin@famillekouakou.ci</strong></div>
+      </div>
+    </div>
+    <script src="auth.js"></script>
+  </body>
+</html>
